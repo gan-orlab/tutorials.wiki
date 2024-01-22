@@ -28,6 +28,9 @@ Clusters of Compute Canada are all using Linux opearting system. So you have to 
 for example: `ssh -l liulang beluga.computecanada.ca`
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/df5c7a8b-54be-44ed-b696-0c1a6a767bc9)
 
+4. set up your home folder 
+* type `cp -a ~dionnela/documents/default_environment/.[a-z]* ~/projects/def-grouleau/COMMON/* ~/` after you SSH to compute canada
+
 
 ## Mac 
 * go to Launchpad and type **terminal**, and then click terminal
@@ -54,3 +57,8 @@ for example: `ssh -l liulang beluga.computecanada.ca`
 for example: `ssh -l liulang beluga.computecanada.ca`
 
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/993c245d-bbd9-420d-95a8-047d02938747)
+
+
+4. set up your home folder 
+* type `cp -a ~dionnela/documents/default_environment/.[a-z]* ~/projects/def-grouleau/COMMON/* ~/` after you SSH to compute canada
+
