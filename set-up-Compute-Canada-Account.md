@@ -23,7 +23,7 @@ e. Make this role primary? Yes
 f. Disable old roles? No
 
 * submit application
-* email Dan after your application and tell him your CCRI. Your CCRI can be found in 
+3. email Dan after your application and tell him your CCRI. Your CCRI can be found in 
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/fbab5314-b58a-47de-91b6-e9d48e27a219)
 
 
