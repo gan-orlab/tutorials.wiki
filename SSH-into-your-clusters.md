@@ -2,8 +2,8 @@
 Clusters of Compute Canada are all using Linux opearting system. So you have to run your jobs by entering commands (yes, I know it is annoying)
 
 
-1. create your SSH key
 ## Windows
+1. create your SSH key
 * Click Start, type **PowerShell**, and then click Windows PowerShell.
 * type `ssh-keygen -t rsa` in the window
 
@@ -33,6 +33,7 @@ for example: `ssh -l liulang beluga.computecanada.ca`
 
 
 ## Mac 
+1. create your SSH key
 * go to Launchpad and type **terminal**, and then click terminal
 * type `ssh-keygen -t rsa` in the window
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/36dc6100-cdfc-48c7-91bd-f6e40bf29782)
