@@ -51,9 +51,42 @@ create a virtual environment for your project (I recommend you all to create one
 2. create a virtual environment 
 3. activate it 
 4. install python packages
-### From now on, this environment can be used to run your program.
+### run your program in this environment
 0. request a node (explained in the next tutorial)
 1. load desired modules 
 2. activate your virtual environment
 3. run your jobs
+
+## R
+Compute Canada also prepares modules for R software and its packages. the workflow of running an R script is similar to the steps above. 
+
+for example:
+`module load StdEnv/2020  gcc/9.3.0 r-bundle-bioconductor/3.14 r/4.1.2`
+
+r-bundle-bioconductor contains all commoon R packages bioinformaticians usually use. For more information, please see this [link](https://docs.alliancecan.ca/wiki/Available_software) and expand the table of r-bundle-bioconductor. check if the packages you are looking  for are in this bundle. (dplyr is on it)
+
+gcc/9.30 and StdEnv/2020 are required to be loaded for r-bundle-bioconductor/3.14 and r/4.1.2.
+
+
+**when the R packages are not on r-bundle-bioconductor**
+you can install them in your home folder.
+### setup environment (**dont do this in a node!**)
+1. load desired modules 
+2. create a virtual environment and activate it (optional if the package is not specific to an R version)
+3. install R packages ([reference](https://docs.alliancecan.ca/wiki/R/en#Installing_R_packages))
+### run your program in this environment
+0. request a node (explained in the next tutorial)
+1. load desired modules 
+2. activate your virtual environment (optional)
+3. run your Rscript
+
+
+
+## MATLAB
+
+I don't use MATLAB on Compute Canada. But the steps to run MATLAB script is similar to Python and R.
+For more information, please check the [link](https://docs.alliancecan.ca/wiki/MATLAB)
+
+ 
+
 
