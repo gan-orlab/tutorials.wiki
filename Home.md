@@ -6,7 +6,7 @@ Please go through them step by step when you are new to the lab
 ## 1. set up Compute Canada Account
 ## 2. SSH into your clusters
 ## 3. set up remote control on VScode
-## 4. scratch, projects and nearline folders
+## 4. filesystem
 ## 5. load modules for your working environment (Python, R and MATLAB)
 ## 6. sbatch, srun and salloc
 ## 7. PLINK
