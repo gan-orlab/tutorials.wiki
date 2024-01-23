@@ -8,7 +8,7 @@ version control is an annoying and complicated topic in programming.
 
 To simplify this, `module` feature is implemented in Compute Canada. please see this [reference](https://docs.alliancecan.ca/wiki/Utiliser_des_modules/en) for more information
 
-Basically, before you run any programs, you should follow the follwoing steps:
+Basically, before you run any programs, you should go through the following steps:
 1. check the version of your program you are gonna run.
 2. see if this program is available in Compute canda by searching in this [link](https://docs.alliancecan.ca/wiki/Available_software)
 3. use `module` command to `spider` the requirements of loading the module you are looking for.
