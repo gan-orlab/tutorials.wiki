@@ -24,7 +24,7 @@ VScode can be used to manage your projects when coding. it supports Python, R, M
 9. copy paste the following text to the config file (**change username and username_computecanada to yours first**)
 
 
-## Mac
+## Windows
 Host beluga.computecanada.ca
 
 &nbsp;&nbsp; HostName beluga4.computecanada.ca
@@ -42,7 +42,7 @@ Host narval.computecanada.ca
 &nbsp;&nbsp; User username_computecanada
 
 
-## Windows 
+## Mac
 Host narval.computecanada.ca
 
 &nbsp;&nbsp; HostName narval.computecanada.ca
