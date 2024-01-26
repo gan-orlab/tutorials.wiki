@@ -71,3 +71,4 @@ Then we utilize --wrap to submit the job with 2 cpus, 10gb and time limits of 3 
 `sbatch -c 2 --mem=10g -t 3:0:0 --wrap "$command" --account=def-grouleau --out GWAS_ABCD_main_smri_vol_scs_wholeb.out`
 
 ## salloc
+use salloc for small and quick tasks. this will create an interactive node which you can perform your tasks with assigned resources.
