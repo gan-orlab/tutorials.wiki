@@ -9,6 +9,7 @@ Please go through them step by step when you are new to the lab
 ## 4. filesystem
 ## 5. load modules for your working environment (Python, R and MATLAB)
 ## 6. sbatch, srun and salloc
+## 7. screen
 ## 7. PLINK
 ## 8. bcftools
 ## 9. Available data and scripts.
