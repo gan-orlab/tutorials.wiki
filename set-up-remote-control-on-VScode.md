@@ -7,7 +7,7 @@ VScode can be used to manage your projects when coding. it supports Python, R, M
 2. go to **Extensions** and type `ssh`
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/4c72ce00-5ec3-409e-82a6-179b839f68a1)
 3. install Remote - SSH
-4. With the Remote - SSH extension installed, you will see a new Status bar item at the far left. The Remote Status bar item can quickly show you in which context VS Code is running (local or remote)
+4. With the Remote - SSH extension installed, you will see a new Status bar item at the bottom left. The Remote Status bar item can quickly show you in which context VS Code is running (local or remote)
 
 **local**
 ![image](https://github.com/gan-orlab/tutorials/assets/128440325/d87cebf6-b6be-4cb5-afa9-f08c09c868c4)
