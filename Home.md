@@ -13,6 +13,6 @@ Please go through them step by step when you are new to the lab
 ## 8. PLINK (incompleted)
 ## 9. bcftools (incompleted)
 ## 10. Available data and scripts. (incompleted)
-## 11. MIPs dataset (incompleted)
+## 11. MIPs database (incompleted)
 ## 12. UKB data (incompleted)
 ## 13. UKB data (WGS, WES and proteomics data) (incompleted)
