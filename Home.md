@@ -15,4 +15,4 @@ Please go through them step by step when you are new to the lab
 ## 10. Available data and scripts. (incompleted)
 ## 11. MIPs database (incompleted)
 ## 12. UKB data (incompleted)
-## 13. UKB data (WGS, WES and proteomics data) (incompleted)
+## 13. [UKB data (WGS data)](https://github.com/gan-orlab/tutorials/wiki/13.-UKB-data-(WGS-data)) 
